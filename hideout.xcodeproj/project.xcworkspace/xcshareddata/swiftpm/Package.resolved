@@ -1,0 +1,15 @@
+{
+  "originHash" : "550a157bb115fe6c5f466cb25384e0d4094a2f1c1e2868d9d9dab5459a4c8855",
+  "pins" : [
+    {
+      "identity" : "ios-animatedbuttonlib",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lymanny/iOS-AnimatedButtonLib.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "2c3b7ce34df2cfd0e0b1a0e8ea89acf94cd24719"
+      }
+    }
+  ],
+  "version" : 3
+}
